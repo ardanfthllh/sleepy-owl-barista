@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sleepy owl barista pouring a hilariously crooked latte heart.
+"""Sleepy owl barista pouring one hilariously crooked latte heart.
 
 Pure-stdlib procedural illustration (zlib/struct PNG writer, scanline
 rasteriser, 2x supersampling). Deterministic: no randomness, no clock.
